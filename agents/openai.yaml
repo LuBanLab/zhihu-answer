@@ -1,0 +1,4 @@
+interface:
+  display_name: "知乎高赞回答 · 技术与行业"
+  short_description: "撰写与改编知乎技术/AI/研发效能回答，前 3 行亮结论、严格控字数、纯知乎友好 Markdown"
+  default_prompt: "用 $zhihu-answer 回答下面这个知乎问题：前 3 行直接亮出明确结论，控制字数，保持一线工程师平实克制又有锋芒的表达。"
